@@ -1,0 +1,12 @@
+CB2Txt — CB2Txt (RU / EN) — короткие описания для карточки проекта
+
+RU (для CurseForge Summary, до 256 символов):
+Выделите область — мод найдёт в ней командные блоки и разложит их по отдельным .txt, каждая выгрузка в свою папку. Координаты ~ ~ ~ разворачиваются автоматически.
+
+EN (Modrinth / CurseForge summary):
+Select an area and CB2Txt exports every command block inside to its own .txt file, one folder per export, with ~ ~ ~ resolved to absolute coordinates.
+
+Теги для карточки: minecraft, fabric, command blocks, utility, tools, redstone
+
+Категории CurseForge: Utility & QoL, Map and Information (или Server Utility)
+Категории Modrinth: utility, management, optimization (если сомневаетесь — только utility)
