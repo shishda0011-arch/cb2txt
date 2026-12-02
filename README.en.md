@@ -22,7 +22,7 @@ Exports go to `<game dir>/cb2txt/<date>_<name>/`.
 
 ## Menu
 
-Press **K**: area corners (three fields per corner), "From position" to fill the fields with your coordinates, "Export", a list of recent exports, plus "Open folder" and "Refresh".
+Press **K** (same key closes it): area corners (three fields per corner), a "Position" button next to each corner to fill it with your coordinates, "Export", a list of recent exports, plus "Open folder" and "Refresh".
 
 ## Commands
 
