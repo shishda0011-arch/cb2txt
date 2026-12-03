@@ -1,8 +1,8 @@
 # CB2Txt
 
-**Minecraft 26.3 · Fabric** · [English version](README.en.md) · [Скачать](../../releases/latest)
+**Minecraft 1.20.1 – 26.3 · Fabric** · [English version](README.en.md) · [Скачать](../../releases/latest)
 
-![Minecraft](https://img.shields.io/badge/Minecraft-26.3-62b47a)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1%20%E2%80%93%2026.3-62b47a)
 ![Loader](https://img.shields.io/badge/Loader-Fabric-e6bd5a)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
@@ -22,12 +22,26 @@
 
 ## Скачать
 
-Готовый jar под 26.3 и архив с модом — в [Releases](../../releases/latest).
+Готовые jar под все версии — в [Releases](../../releases/latest).
+
+## Поддерживаемые версии
+
+| Minecraft | Java | Jar |
+|---|---|---|
+| 1.20.1 | 17 | `cb2txt-1.20.1-0.1.0.jar` |
+| 1.21.1 | 21 | `cb2txt-1.21.1-0.1.0.jar` |
+| 1.21.10 | 21 | `cb2txt-1.21.10-0.1.0.jar` |
+| 1.21.11 | 21 | `cb2txt-1.21.11-0.1.0.jar` |
+| 26.1.x | 25 | `cb2txt-26.1.x-0.1.0.jar` |
+| 26.2 | 25 | `cb2txt-26.2-0.1.0.jar` |
+| 26.3 | 25 | `cb2txt-26.3.x-0.1.0.jar` |
+
+Ставь ровно один jar — под свою версию игры.
 
 ## Установка
 
 1. [Fabric Loader](https://fabricmc.net/use/) 0.19.0+ и [Fabric API](https://modrinth.com/mod/fabric-api).
-2. Jar в папку `mods`. Нужна Java 25.
+2. Jar под свою версию игры в папку `mods`. Java: 17 для 1.20.1, 21 для 1.21.x, 25 для 26.x.
 3. Выгрузки лежат в `<папка игры>/cb2txt/<дата>_<имя>/`.
 
 ## Меню
@@ -60,11 +74,14 @@
 
 ## Сборка
 
+Каждая версия игры — отдельный проект в `ports/<версия>`: у них разные маппинги и разные API интерфейса.
+
 ```
+cd ports/26.3
 gradle build
 ```
 
-Jar: `build/libs/cb2txt-26.3.x-0.1.0.jar`.
+Jar: `ports/<версия>/build/libs/cb2txt-<версия>-0.1.0.jar`. Корневой проект в `src/` — эталон для 26.3.
 
 ## Как это сделано
 

@@ -1,8 +1,8 @@
 # CB2Txt
 
-**Minecraft 26.3 · Fabric** · [Русская версия](README.md) · [Download](../../releases/latest)
+**Minecraft 1.20.1 – 26.3 · Fabric** · [Русская версия](README.md) · [Download](../../releases/latest)
 
-![Minecraft](https://img.shields.io/badge/Minecraft-26.3-62b47a)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1%20%E2%80%93%2026.3-62b47a)
 ![Loader](https://img.shields.io/badge/Loader-Fabric-e6bd5a)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
@@ -22,7 +22,21 @@ The mod goes on the client and on the server. In singleplayer it works out of th
 
 ## Download
 
-The jar for 26.3 and a zip with the mod are in [Releases](../../releases/latest).
+Ready jars for every version are in [Releases](../../releases/latest).
+
+## Supported versions
+
+| Minecraft | Java | Jar |
+|---|---|---|
+| 1.20.1 | 17 | `cb2txt-1.20.1-0.1.0.jar` |
+| 1.21.1 | 21 | `cb2txt-1.21.1-0.1.0.jar` |
+| 1.21.10 | 21 | `cb2txt-1.21.10-0.1.0.jar` |
+| 1.21.11 | 21 | `cb2txt-1.21.11-0.1.0.jar` |
+| 26.1.x | 25 | `cb2txt-26.1.x-0.1.0.jar` |
+| 26.2 | 25 | `cb2txt-26.2-0.1.0.jar` |
+| 26.3 | 25 | `cb2txt-26.3.x-0.1.0.jar` |
+
+Install exactly one jar, the one matching your game version.
 
 ## Install
 
@@ -64,7 +78,16 @@ Press **K**:
 gradle build
 ```
 
-Jar: `build/libs/cb2txt-26.3.x-0.1.0.jar`.
+## Building
+
+Every game version is its own project in `ports/<version>`: the mappings and the GUI API differ between them.
+
+```
+cd ports/26.3
+gradle build
+```
+
+Jar: `ports/<version>/build/libs/cb2txt-<version>-0.1.0.jar`. The root project in `src/` is the reference for 26.3.
 
 ## How this was made
 
